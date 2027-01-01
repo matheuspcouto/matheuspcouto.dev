@@ -1,6 +1,6 @@
 {
   "name": "matheuspcouto.dev",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Portfolio - Matheus Pimentel Do Couto",
   "author": "Matheus Pimentel Do Couto",
   "license": "ISC",
@@ -39,17 +39,24 @@
     "@angular/compiler-cli": "21.2.22",
     "@commitlint/cli": "21.2.1",
     "@commitlint/config-conventional": "21.2.0",
-    "@vitest/coverage-v8": "4.1.10",
+    "@vitest/coverage-v8": "4.1.12",
     "angular-eslint": "21.4.0",
     "eslint": "9.39.5",
     "eslint-plugin-no-secrets": "2.3.3",
     "eslint-plugin-security": "4.0.1",
     "globals": "17.9.0",
     "husky": "9.1.7",
-    "jsdom": "26.1.0",
+    "jsdom": "27.4.0",
     "typescript": "5.9.3",
-    "typescript-eslint": "8.66.0",
+    "typescript-eslint": "8.79.0",
     "vitest": "^4.1.11",
     "zone.js": "^0.16.2"
+  },
+  "overrides": {
+    "semver@^7.0.0": "7.8.6",
+    "beasties": "0.5.7",
+    "glob": "15.0.21",
+    "minimatch": "11.0.33",
+    "tar": "8.2.4"
   }
 }
