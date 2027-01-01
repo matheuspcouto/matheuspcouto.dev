@@ -118,12 +118,12 @@ The platform strengthened my professional positioning by improving how recruiter
 - **Vitest** 4.1 — Fast unit testing framework
 - **@analogjs/vitest-angular** 2.6 — Angular testing integration (ComponentFixture, TestBed)
 - **@vitest/coverage-v8** 4.1 — Code coverage provider (V8)
-- **jsdom** 26.1 — Virtual DOM for tests
+- **jsdom** 27.4 — Virtual DOM for tests
 
 ### Quality & Linting
 - **ESLint** 9.39 — Static code linting
 - **angular-eslint** 21.4 — Angular rules and templates for ESLint
-- **typescript-eslint** 8.66 — TypeScript parser and rules for ESLint
+- **typescript-eslint** 8.79 — TypeScript parser and rules for ESLint
 - **eslint-plugin-security** 4.0 — Insecure pattern detection
 - **eslint-plugin-no-secrets** 2.3 — Hardcoded secrets detection
 
